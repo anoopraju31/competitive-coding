@@ -41,3 +41,16 @@ function findTheDifference(s: string, t: string): string {
   diff += t.charCodeAt(t.length - 1);
   return String.fromCharCode(diff);
 };
+
+// Sorting
+// Time: O(nlogn)
+// Space: O(n)
+// var findTheDifference = function(s, t) {
+//     const a = s.split('').sort();
+//     const b = t.split('').sort();
+
+//     for (let i = 0; i < a.length; i++) {
+//         if (a[i] !== b[i]) return b[i];
+//     }
+//     return b[b.length - 1];
+// };
