@@ -1,5 +1,5 @@
 function countPyramids(grid: number[][]): number {
-    const count = (g) => {
+    const count = (g: number[][]) => {
         const m = g.length, n = g[0].length;
         let below = g[m - 1].slice();   // dp of the row underneath
         let total = 0;
