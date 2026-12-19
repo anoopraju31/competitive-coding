@@ -3,6 +3,9 @@
 ### CodeChef
 1. [Chef and Happy String](https://www.codechef.com/practice/course/strings/STRINGS/problems/HAPPYSTR) : [solution](codechef/ChefAndHappyString/)
 
+### CSES
+1. [Dice Combinations](https://cses.fi/problemset/task/1633) : [solution](cses/DiceCombinations/)
+
 ### GFG
 1. [Check if array is sorted](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) : [solution](gfg/CheckIfArrayIsSorted/)
 2. [Find the smallest and second smallest element in an array](https://www.geeksforgeeks.org/problems/find-the-smallest-and-second-smallest-element-in-an-array3226/1) : [solution](gfg/FindTheSmallestAndSecondSmallestElementInAnArray/)
@@ -266,3 +269,19 @@
 255. [Clear Digits](https://leetcode.com/problems/clear-digits/) : [solution](leetcode/3174_ClearDigits)
 256. [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) : [solution](leetcode/3561_ResultingStringAfterAdjacentRemovals)
 257. [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) : [solution](leetcode/3884_FirstMatchingCharacterFromBothEnds)
+258. [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) : [solution](leetcode/2295_ReplaceElementsInAnArray)
+259. [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) : [solution](leetcode/3983_SubsequenceAfterOneReplacement)
+260. [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) : [solution](leetcode/387_FirstUniqueCharacterInAString)
+261. [Find the Difference](https://leetcode.com/problems/find-the-difference/) : [solution](leetcode/389_Find_TheDifference)
+262. [Keyboard Row](https://leetcode.com/problems/keyboard-row/) : [solution](leetcode/500_KeyboardRow)
+263. [Distribute Candies](https://leetcode.com/problems/distribute-candies/) : [solution](leetcode/575_DistributeCandies)
+264. [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) : [solution](leetcode/599_MinimumIndexSumOfTwoLists)
+265. [Set Mismatch](https://leetcode.com/problems/set-mismatch/) : [solution](leetcode/645_SetMismatch)
+266. [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) : [solution](leetcode/36_ValidSudoku)
+267. [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) : [solution](leetcode/3732_MaximumProductOfThreeElementsAfterOneReplacement)
+268. [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) : [solution](leetcode/1844_ReplaceAllDigitsWithCharacters)
+269. [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) : [solution](leetcode/2088_CountFertilePyramidsInALand)
+270. [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) : [solution](leetcode/3738_LongestNonDecreasingSubarrayAfterReplacingAtMostOneElement)
+271. [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) : [solution](leetcode/3872_LongestArithmeticSequenceAfterChangingAtMostOneElement)
+272. [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) : [solution](leetcode/3500_MinimumCostToDivideArrayIntoSubarrays)
+273. [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) : [solution](leetcode/1961_CheckIfStringIsAPrefixOfArray)
